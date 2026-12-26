@@ -1,0 +1,21 @@
+iddelishvisuals/
+├── .github/workflows/build.yml
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+├── gradle/wrapper/gradle-wrapper.properties
+└── src/main/
+    ├── java/iddelishvisuals/
+    │   ├── IddelishVisualsClient.java
+    │   ├── config/IddelishConfig.java
+    │   ├── hud/TargetHudRenderer.java
+    │   ├── render/TrajectoryRenderer.java
+    │   ├── render/DamageNumberRenderer.java
+    │   ├── particle/HitParticleManager.java
+    │   ├── particle/IddelishParticle.java
+    │   ├── mixin/LivingEntityDamageMixin.java
+    │   └── util/CachedString.java
+    └── resources/
+        ├── fabric.mod.json
+        ├── iddelishvisuals.client.mixins.json
+        └── assets/iddelishvisuals/lang/en_us.json
